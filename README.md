@@ -12,9 +12,8 @@ Bella Kang's academic website, built with the [al-folio](https://github.com/alsh
 | Optional "selected research" list (off by default) | `_bibliography/papers.bib`; turn on with `selected_papers: true` in `_pages/about.md` |
 | Research notes (one page each) | `_projects/verification.md`, `networks.md` |
 | Research index page and collaborative research text | `_pages/research.md` |
-| Experiences page (logo + short roles) | `_pages/experiences.md`; roles come from `_data/cv.yml`; logos in `assets/img/logos/` |
+| Experiences page (education, research, teaching, methods, CV download) | `_pages/experiences.md`; entries in `_data/cv.yml`; logos in `assets/img/logos/`; PDF in `assets/pdf/` |
 | Teaching page | `_pages/teaching.md` |
-| CV page | `_data/cv.yml`; the PDF is `assets/pdf/Bella-Kang-Academic-CV.pdf` |
 | Accent color, serif headings, plum top band | top of `_sass/_custom.scss` |
 | Name, site description, URL | `_config.yml` |
 

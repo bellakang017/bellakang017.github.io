@@ -21,4 +21,4 @@ nav_order: 2
 
 As co-principal investigator on a funded health communication study, I work with colleagues in sociology and nursing to examine role strain, self-silencing, and help-seeking among Korean American midlife women. I helped refine bilingual survey measures and conduct and code interviews. On the HERO project, I help facilitate conversations about what students would welcome from robots in residence halls and where they would draw a boundary.
 
-[Read about my roles and contributions →]({{ '/cv/#research-experience' | relative_url }})
+[See my research roles →]({{ '/experiences/#research' | relative_url }})

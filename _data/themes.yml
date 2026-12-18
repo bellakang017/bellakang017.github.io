@@ -10,7 +10,7 @@
       img: publication_preview/thesis.webp
     - title: HERO Project
       status: Research assistant · Robots in residence halls
-      url: /cv/#research-experience
+      url: /experiences/#research
 
 - title: Virtual environments
   blurb: How players choose avatars in virtual environments.
@@ -28,7 +28,7 @@
   items:
     - title: Role strain and health communication
       status: Co-principal investigator · Funded study
-      url: /cv/#research-experience
+      url: /experiences/#research
     - title: WPAPP-K Digital Health Study
       status: Undergraduate research assistant · 2023–2025
-      url: /cv/#research-experience
+      url: /experiences/#research

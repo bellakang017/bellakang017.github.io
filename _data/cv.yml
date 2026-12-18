@@ -1,21 +1,24 @@
-# Data for the CV page (_pages/cv.md). Edit entries here; the page updates on the next build.
-# Dates: the badge shows the year. Leave end_date out for "Present".
+# Data for the experiences page (_pages/experiences.md). Edit entries here; the page updates on the next build.
+# "period" is the date text shown on the page. start_date/end_date set the order (newest first).
 
 education:
   - studyType: MA in Advertising, Thesis Track
     institution: The University of Texas at Austin
     area: Expected May 2027 · GPA 3.91/4.00
+    line: Thesis adviser Dr. Jihye Lee
+    period: Expected May 2027
     date: 2027-05
     highlights:
       - "Stan Richards School of Advertising & Public Relations, Moody College of Communication. Thesis adviser: Dr. Jihye Lee."
   - studyType: BS in Advertising
     institution: The University of Texas at Austin
     area: August 2025 · GPA 3.88/4.00
+    line: Honors Graduate
+    period: August 2025
     date: 2025-08
     highlights:
       - Honors Graduate. Dean's List, five semesters.
 
-# period, unit and link are used by the experiences page (_pages/experiences.md)
 research:
   - position: AI trust and verification
     company: MA researcher
@@ -49,10 +52,12 @@ research:
 teaching:
   - position: Teaching Assistant, Media Planning
     company: ADV 345J
+    period: Fall 2026 – present
     start_date: 2026-08
     summary: "I hold individual review sessions and create materials to support research, presentations, and team assignments in a course enrolling 105 students."
   - position: Graduate Consultant
     company: Office of Career and Life Design
+    period: December 2025 – May 2026
     start_date: 2025-12
     end_date: 2026-05
     summary: "I designed career workshops for international graduate students, coordinated programs with campus partners, and developed newsletters, discussion guides, and practice activities. [See the workshop materials.](/teaching/)"
