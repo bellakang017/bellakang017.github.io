@@ -1,0 +1,34 @@
+# Research themes shown as columns on the home page (_includes/themes.liquid).
+# img: a file in assets/img/ (optional). url: a page on this site.
+
+- title: Human–AI interaction
+  blurb: When students check advice from an AI assistant.
+  items:
+    - title: When students check an AI answer
+      status: MA thesis · Experiment in progress
+      url: /research/verification/
+      img: publication_preview/thesis.webp
+    - title: HERO Project
+      status: Research assistant · Robots in residence halls
+      url: /cv/#research-experience
+
+- title: Virtual environments
+  blurb: How players choose avatars in virtual environments.
+  items:
+    - title: Gendered character selection
+      status: Network analysis · Descriptive findings
+      url: /research/networks/
+      img: publication_preview/network.webp
+    - title: Interactive network explorer
+      status: 15,685 respondents · 148 champions
+      url: /research/network-explorer/
+
+- title: Health communication
+  blurb: How cultural expectations shape conversations about health.
+  items:
+    - title: Role strain and health communication
+      status: Co-principal investigator · Funded study
+      url: /cv/#research-experience
+    - title: WPAPP-K Digital Health Study
+      status: Undergraduate research assistant · 2023–2025
+      url: /cv/#research-experience

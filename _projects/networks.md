@@ -1,0 +1,33 @@
+---
+layout: page
+title: "Gendered character selection in League of Legends"
+description: "A two-mode network analysis of the champions that players reported using in a June 2020 Reddit survey."
+kicker: "SOC 387C · Faculty-review manuscript"
+img: assets/img/publication_preview/network.webp
+importance: 3
+---
+
+<p class="kicker">SOC 387C · Faculty-review manuscript</p>
+
+<div class="research-note">
+<section id="structure"><h2>From a survey response to a network tie</h2>
+<p>In a June 2020 community survey, players named their main champion (Q1) and additional champions they played (Q2). I counted each distinct respondent–champion pair once. That produced <strong>152,849 ties linking 15,685 respondents to 148 champions</strong>. Someone who listed Quinn in both questions contributes one tie to Quinn. <a href="/assets/pdf/network/figure_2_survey_network_example.pdf">See how two survey responses become ties (PDF)</a>.</p>
+<figure class="project-figure"><a href="/assets/pdf/network/01_network_neighborhood_panels.pdf" aria-label="Open full-size PDF: Full network and the respondents connected to Quinn, Teemo, and Riven."><img class="img-fluid" src="/assets/img/research/network/01_network_neighborhood_panels.png" width="2048" height="1920" loading="lazy" alt="Full network and the respondents connected to Quinn, Teemo, and Riven."></a><figcaption>The same node coordinates appear in all four panels. Quinn connects to 797 respondents, Teemo to 1,331, and Riven to 903. Each neighborhood contains everyone who listed that champion. <a href="/assets/pdf/network/01_network_neighborhood_panels.pdf">Open full-size PDF</a></figcaption></figure>
+<p><a class="btn btn-sm z-depth-0 explore-btn" href="/research/network-explorer/">Explore the interactive network</a></p></section>
+
+<section id="findings"><h2>Which champions do players name as their main?</h2>
+<p>To compare players who named champions with similar team responsibilities, I used Q1 responses with a single identifiable main and grouped them by the champion’s dominant role. Within each of the five roles, a larger share of women than men named a female-coded champion. The largest observed gap was in Support: <strong>84.4% of 754 women and 49.6% of 2,227 men</strong>.</p>
+<figure class="project-figure"><a href="/assets/pdf/network/02_lane_gender_comparison.pdf" aria-label="Open full-size PDF: Within-role percentages of women and men who named a female-coded champion as their single main across five roles."><img class="img-fluid" src="/assets/img/research/network/02_lane_gender_comparison.png" width="2048" height="1150" loading="lazy" alt="Within-role percentages of women and men who named a female-coded champion as their single main across five roles."></a><figcaption>Each point is a share within one respondent-gender and champion-role group. The lines show 95% Wilson intervals. The role is the champion’s dominant role in the June 2020 snapshot. The survey did not record each respondent’s in-game position. <a href="/assets/pdf/network/02_lane_gender_comparison.pdf">Open full-size PDF</a></figcaption></figure>
+<details class="network-extra"><summary>How team roles map onto Summoner’s Rift</summary><figure class="project-figure"><a href="/assets/img/research/network/figure_1_summoners_rift_positions.png" aria-label="Open full-size image: Map of Summoner’s Rift showing the top, middle, jungle, and bottom areas and the two bottom-lane roles."><img class="img-fluid" src="/assets/img/research/network/figure_1_summoners_rift_positions.png" width="1935" height="1005" loading="lazy" alt="Map of Summoner’s Rift showing the top, middle, jungle, and bottom areas and the two bottom-lane roles."></a><figcaption>A five-player team has five roles. ADC and Support share the bottom lane, which is why the analysis treats them separately. <a href="/assets/img/research/network/figure_1_summoners_rift_positions.png">Open full-size image</a></figcaption></figure></details>
+<p>Individual champions add detail to that comparison. Among respondents naming a Top main, 16.6% of women and 3.5% of men named Quinn, while 6.6% of women and 8.7% of men named Riven. Both champions were coded female. In Support, 20.7% of women and 4.4% of men named Nami.</p>
+<div class="links"><a href="/assets/pdf/network/03_top_champion_heatmap.pdf">Top champion heatmap (PDF)</a><a href="/assets/pdf/network/04_support_champion_heatmap.pdf">Support champion heatmap (PDF)</a></div></section>
+
+<section id="support"><h2>Support across players’ repertoires</h2>
+<p>A respondent who mains a Top champion may also list a Support champion. Returning to Q1 and Q2 together brings those connections into view. Here, <strong>9,314 respondents</strong> listed at least one of the 25 Support-coded champions.</p><figure class="project-figure"><a href="/assets/pdf/network/05b_support_network_labeled_detail.pdf" aria-label="Open full-size PDF: A ring of 25 named Support champions connected to the 9,314 respondents who listed them."><img class="img-fluid" src="/assets/img/research/network/05b_support_network_labeled_detail.png" width="2048" height="1969" loading="lazy" alt="A ring of 25 named Support champions connected to the 9,314 respondents who listed them."></a><figcaption>The Support network includes 32,914 distinct selections across main and additional champions. Diamonds identify champions, and pink edges trace choices reported by women. Champions are arranged alphabetically, so nearby labels do not indicate a detected community. <a href="/assets/pdf/network/05b_support_network_labeled_detail.pdf">Open full-size PDF</a></figcaption></figure></section>
+
+<section id="model"><h2>What would an ERGM test?</h2>
+<p>Players vary in how many champions they list, and champions vary in popularity. My proposed conditional exponential random graph model (ERGM) asks whether the association between respondent gender and champion gender persists when each player’s repertoire size and each champion’s popularity are held fixed. A second specification accounts for differences in role selection.</p>
+<p>The figures show observed survey choices under provisional champion coding. Adjusted estimates are pending validation. The voluntary Reddit sample also limits how broadly these patterns can be generalized.</p></section>
+<section id="source"><h2>Data origin</h2><p>My analysis uses the June 2020 community survey on champion-specific demographics. The original recruitment post documents how respondents were invited.</p><a class="textlink" href="https://www.reddit.com/r/leagueoflegends/comments/gv9auo/quick_survey_championspecific_demographics/">Original survey announcement</a></section>
+
+</div>

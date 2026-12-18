@@ -1,0 +1,7 @@
+# Colors for the small labels next to each item in "selected research".
+"MA Thesis":
+  color: "#673a58"
+"Proposal":
+  color: "#8a5a7b"
+"Network":
+  color: "#4b5968"

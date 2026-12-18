@@ -1,0 +1,67 @@
+# Data for the CV page (_pages/cv.md). Edit entries here; the page updates on the next build.
+# Dates: the badge shows the year. Leave end_date out for "Present".
+
+education:
+  - studyType: MA in Advertising, Thesis Track
+    institution: The University of Texas at Austin
+    area: Expected May 2027 · GPA 3.91/4.00
+    date: 2027-05
+    highlights:
+      - "Stan Richards School of Advertising & Public Relations, Moody College of Communication. Thesis adviser: Dr. Jihye Lee."
+  - studyType: BS in Advertising
+    institution: The University of Texas at Austin
+    area: August 2025 · GPA 3.88/4.00
+    date: 2025-08
+    highlights:
+      - Honors Graduate. Dean's List, five semesters.
+
+# period, unit and link are used by the experiences page (_pages/experiences.md)
+research:
+  - position: AI trust and verification
+    company: MA researcher
+    period: Fall 2026 – present
+    link: /research/verification/
+    start_date: 2026-08
+    summary: "I designed two AI interfaces to study the role of university branding in information evaluation. [Read the thesis design.](/research/verification/)"
+  - position: Role strain and health communication
+    company: Co-principal investigator · PI Garam Yang
+    period: October 2025 – present
+    start_date: 2025-10
+    summary: "I co-lead a mixed-methods study of Korean American midlife women with colleagues in sociology and nursing. My work spans bilingual survey refinement, grant and IRB materials, semi-structured interviews, and qualitative coding in Dedoose. Our team received a $2,500 UT Austin Health Communication Scholars Program Research Grant in March 2026."
+  - position: HERO Project
+    company: Research assistant · PI Dr. Chen Yu
+    period: October 2026 – present
+    start_date: 2026-10
+    summary: "I review pilot survey data from 80 participants and interface mockups, and facilitate paired discussions about students' expectations for robots in residence halls, including desired capabilities and boundaries for their behavior."
+  - position: AI communication and socioeconomic inequality
+    company: Research assistant · Faculty mentor Dr. Jihye Lee
+    period: July 2026 – present
+    start_date: 2026-07
+    summary: "For a coauthored manuscript on socioeconomic differences in AI use, I synthesized work on two distinct judgments: whether an AI system is capable and whether it acts in a user's interests. The work was selected for presentation at ICA 2027. For a separate manuscript, I manually coded 925 adult–ChatGPT dialogues to support human validation."
+  - position: WPAPP-K Digital Health Study
+    company: Undergraduate research assistant · PI Dr. Wonshik Chee
+    unit: School of Nursing
+    period: December 2023 – May 2025
+    start_date: 2023-12
+    end_date: 2025-05
+    summary: "At the School of Nursing, I managed and validated more than 150 participant records weekly, supported outreach and screening, and designed a conference poster, two research presentations, and three recruitment flyers."
+
+teaching:
+  - position: Teaching Assistant, Media Planning
+    company: ADV 345J
+    start_date: 2026-08
+    summary: "I hold individual review sessions and create materials to support research, presentations, and team assignments in a course enrolling 105 students."
+  - position: Graduate Consultant
+    company: Office of Career and Life Design
+    start_date: 2025-12
+    end_date: 2026-05
+    summary: "I designed career workshops for international graduate students, coordinated programs with campus partners, and developed newsletters, discussion guides, and practice activities. [See the workshop materials.](/teaching/)"
+  - position: Global Marketing Research Intern
+    company: Dasique
+    location: Seoul, South Korea
+    period: May – July 2025
+    start_date: 2025-05
+    end_date: 2025-07
+    summary: "I analyzed market data, adapted English-language product copy, and created staff training materials for communicating with international customers."
+
+methods: "My graduate coursework spans Social Network Analysis, Computational Methods in Psychology, Psychologically Wise Interventions, Quantitative Marketing Research, and Theories of Persuasive Communication. I use R for data preparation, visualization, and network analysis, Qualtrics for survey experiments, and Dedoose for qualitative coding. I also work with Python."

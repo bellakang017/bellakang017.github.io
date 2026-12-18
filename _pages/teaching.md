@@ -1,0 +1,19 @@
+---
+layout: page
+permalink: /teaching/
+title: teaching
+description: "As a graduate consultant, I designed and facilitated activities for graduate students and postdocs. These are the materials participants used."
+nav: true
+nav_order: 4
+---
+
+<p class="kicker">Office of Career and Life Design · UT Austin</p>
+
+<div class="research-note">
+<section id="interview"><h2>Interview Instinct</h2><p class="metadata">February 24, 2026 · Interactive assessment and print companion</p><p>“Tell me about yourself” is a difficult place to start an interview workshop. I gave participants a smaller choice first. Across 24 scenarios, they considered how they approach a challenge, work with other people, and contribute under pressure. The quiz translates those choices into eight interview-strength profiles. Its design draws on Self-Determination Theory, Regulatory Focus Theory, and cognitive style research, with inspiration from Suzy Welch’s Values Bridge assessment.</p>
+<div class="excerpt"><p class="kicker">From the print handout</p><h3>Build your HIVE story</h3><dl class="hive"><div><dt>H<span>abitat</span></dt><dd>Set the scene.</dd></div><div><dt>I<span>nitiative</span></dt><dd>Explain your role.</dd></div><div><dt>V<span>enture</span></dt><dd>Describe what you did.</dd></div><div><dt>E<span>ffect</span></dt><dd>Say what happened.</dd></div></dl></div>
+<p>For example, the Wise Cat profile invites a participant to recall adapting a message for two different audiences. The handout turns that memory into a 60-second story. A partner listens for one strength and offers one suggestion before they switch roles.</p><div class="links"><a href="https://bellakang017.github.io/gigc-spring/iwg-workshop-2/interview-instinct.html">Try Interview Instinct</a><a href="https://bellakang017.github.io/iwg-handout-v10.html">Open the print handout</a></div></section>
+<section id="directing"><h2>From Using AI to Directing AI</h2><p class="metadata">March 31, 2026 · International Job Search Working Group</p><p>International graduate students often have substantial experience and a specific translation problem: how should they describe that work to a recruiter outside academia? I designed and led a 60-minute session in which each participant chose one document to finish using Microsoft Copilot. I built the companion app around that first choice.</p><div class="path-cards"><div><h3>Résumé</h3><p>Translate academic work into experience a recruiter can recognize.</p></div><div><h3>Cover letter</h3><p>Connect experience to a specific role.</p></div><div><h3>LinkedIn</h3><p>Revise a headline and About section for the intended audience.</p></div></div><p>The app gives participants a destination before they prompt the model. That sequence helped shape the question I now bring to my research: what support does a person need to direct AI toward a goal they have chosen?</p><a class="textlink" href="https://copilot-life-design-v2.vercel.app">Open the companion app</a></section>
+<section id="grad-type"><h2>What’s Your Grad Type?</h2><p class="metadata">2026 · Coffee and Connections Hour</p><p>I designed a ten-question, game-style quiz that pairs each choice with a Life Design coaching prompt. Participants receive one of seven grad types. Conversation cards give them a reason to turn to a peer and a subject to start with.</p><a class="textlink" href="https://bella-sandbox.vercel.app">Play What’s Your Grad Type?</a><figure class="flyer"><img class="img-fluid" src="/assets/img/teaching/coffee-flyer.png" alt="Found the Herd. First Coffee and Connection event flyer featuring a horse and longhorn drinking coffee." width="319" height="399"><figcaption><strong>Outreach for the Coffee and Connection series</strong><br>The February 18 flyer invited graduate students to the first gathering. The illustration and invitation show how the event was introduced before participants entered the room.</figcaption></figure></section>
+
+</div>
