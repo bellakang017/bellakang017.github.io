@@ -1,0 +1,112 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Gendered character selection in League of Legends | Bella Kang </title> <meta name="author" content="Bella Kang"> <meta name="description" content="A two-mode network analysis of the champions that players reported using in a June 2020 Reddit survey."> <meta name="keywords" content="Bella Kang, human-AI interaction, communication research, UT Austin"> <meta property="og:site_name" content="Bella Kang"> <meta property="og:type" content="website"> <meta property="og:title" content="Bella Kang | Gendered character selection in League of Legends"> <meta property="og:url" content="https://bellakang017.github.io/research/networks/"> <meta property="og:description" content="A two-mode network analysis of the champions that players reported using in a June 2020 Reddit survey."> <meta property="og:image" content="https://bellakang017.github.io/assets/img/linkedin-card.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Gendered character selection in League of Legends"> <meta name="twitter:description" content="A two-mode network analysis of the champions that players reported using in a June 2020 Reddit survey."> <meta name="twitter:image" content="https://bellakang017.github.io/assets/img/linkedin-card.png"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.svg?v=a186196f898e9f507d55c36d18a772de"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://bellakang017.github.io/research/networks/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Bella</span> Kang </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/research/">research <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/experiences/">experiences </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">cv </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Gendered character selection in League of Legends</h1> <p class="post-description">A two-mode network analysis of the champions that players reported using in a June 2020 Reddit survey.</p> </header> <article> <p class="kicker">SOC 387C · Faculty-review manuscript</p> <div class="research-note"> <section id="structure"><h2>From a survey response to a network tie</h2> <p>In a June 2020 community survey, players named their main champion (Q1) and additional champions they played (Q2). I counted each distinct respondent–champion pair once. That produced <strong>152,849 ties linking 15,685 respondents to 148 champions</strong>. Someone who listed Quinn in both questions contributes one tie to Quinn. <a href="/assets/pdf/network/figure_2_survey_network_example.pdf">See how two survey responses become ties (PDF)</a>.</p> <figure class="project-figure"><a href="/assets/pdf/network/01_network_neighborhood_panels.pdf" aria-label="Open full-size PDF: Full network and the respondents connected to Quinn, Teemo, and Riven."><img class="img-fluid" src="/assets/img/research/network/01_network_neighborhood_panels.png" width="2048" height="1920" loading="lazy" alt="Full network and the respondents connected to Quinn, Teemo, and Riven."></a><figcaption>The same node coordinates appear in all four panels. Quinn connects to 797 respondents, Teemo to 1,331, and Riven to 903. Each neighborhood contains everyone who listed that champion. <a href="/assets/pdf/network/01_network_neighborhood_panels.pdf">Open full-size PDF</a></figcaption></figure> <p><a class="btn btn-sm z-depth-0 explore-btn" href="/research/network-explorer/">Explore the interactive network</a></p></section> <section id="findings"><h2>Which champions do players name as their main?</h2> <p>To compare players who named champions with similar team responsibilities, I used Q1 responses with a single identifiable main and grouped them by the champion’s dominant role. Within each of the five roles, a larger share of women than men named a female-coded champion. The largest observed gap was in Support: <strong>84.4% of 754 women and 49.6% of 2,227 men</strong>.</p> <figure class="project-figure"><a href="/assets/pdf/network/02_lane_gender_comparison.pdf" aria-label="Open full-size PDF: Within-role percentages of women and men who named a female-coded champion as their single main across five roles."><img class="img-fluid" src="/assets/img/research/network/02_lane_gender_comparison.png" width="2048" height="1150" loading="lazy" alt="Within-role percentages of women and men who named a female-coded champion as their single main across five roles."></a><figcaption>Each point is a share within one respondent-gender and champion-role group. The lines show 95% Wilson intervals. The role is the champion’s dominant role in the June 2020 snapshot. The survey did not record each respondent’s in-game position. <a href="/assets/pdf/network/02_lane_gender_comparison.pdf">Open full-size PDF</a></figcaption></figure> <details class="network-extra"><summary>How team roles map onto Summoner’s Rift</summary><figure class="project-figure"><a href="/assets/img/research/network/figure_1_summoners_rift_positions.png" aria-label="Open full-size image: Map of Summoner’s Rift showing the top, middle, jungle, and bottom areas and the two bottom-lane roles."><img class="img-fluid" src="/assets/img/research/network/figure_1_summoners_rift_positions.png" width="1935" height="1005" loading="lazy" alt="Map of Summoner’s Rift showing the top, middle, jungle, and bottom areas and the two bottom-lane roles."></a><figcaption>A five-player team has five roles. ADC and Support share the bottom lane, which is why the analysis treats them separately. <a href="/assets/img/research/network/figure_1_summoners_rift_positions.png">Open full-size image</a></figcaption></figure></details> <p>Individual champions add detail to that comparison. Among respondents naming a Top main, 16.6% of women and 3.5% of men named Quinn, while 6.6% of women and 8.7% of men named Riven. Both champions were coded female. In Support, 20.7% of women and 4.4% of men named Nami.</p> <div class="links"> <a href="/assets/pdf/network/03_top_champion_heatmap.pdf">Top champion heatmap (PDF)</a><a href="/assets/pdf/network/04_support_champion_heatmap.pdf">Support champion heatmap (PDF)</a> </div></section> <section id="support"><h2>Support across players’ repertoires</h2> <p>A respondent who mains a Top champion may also list a Support champion. Returning to Q1 and Q2 together brings those connections into view. Here, <strong>9,314 respondents</strong> listed at least one of the 25 Support-coded champions.</p> <figure class="project-figure"><a href="/assets/pdf/network/05b_support_network_labeled_detail.pdf" aria-label="Open full-size PDF: A ring of 25 named Support champions connected to the 9,314 respondents who listed them."><img class="img-fluid" src="/assets/img/research/network/05b_support_network_labeled_detail.png" width="2048" height="1969" loading="lazy" alt="A ring of 25 named Support champions connected to the 9,314 respondents who listed them."></a><figcaption>The Support network includes 32,914 distinct selections across main and additional champions. Diamonds identify champions, and pink edges trace choices reported by women. Champions are arranged alphabetically, so nearby labels do not indicate a detected community. <a href="/assets/pdf/network/05b_support_network_labeled_detail.pdf">Open full-size PDF</a></figcaption></figure></section> <section id="model"><h2>What would an ERGM test?</h2> <p>Players vary in how many champions they list, and champions vary in popularity. My proposed conditional exponential random graph model (ERGM) asks whether the association between respondent gender and champion gender persists when each player’s repertoire size and each champion’s popularity are held fixed. A second specification accounts for differences in role selection.</p> <p>The figures show observed survey choices under provisional champion coding. Adjusted estimates are pending validation. The voluntary Reddit sample also limits how broadly these patterns can be generalized.</p></section> <section id="source"><h2>Data origin</h2> <p>My analysis uses the June 2020 community survey on champion-specific demographics. The original recruitment post documents how respondents were invited.</p> <a class="textlink" href="https://www.reddit.com/r/leagueoflegends/comments/gv9auo/quick_survey_championspecific_demographics/" rel="external nofollow noopener" target="_blank">Original survey announcement</a></section> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Bella Kang. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "research",
+          description: "Research notes on human–AI interaction and virtual environments.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-experiences",
+          title: "experiences",
+          description: "research and industry experiences",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/experiences/";
+          },
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "As a graduate consultant, I designed and facilitated activities for graduate students and postdocs. These are the materials participants used.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "Education, research experience, and teaching.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "projects-gendered-character-selection-in-league-of-legends",
+          title: 'Gendered character selection in League of Legends',
+          description: "A two-mode network analysis of the champions that players reported using in a June 2020 Reddit survey.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/networks/";
+            },},{id: "projects-when-students-check-an-ai-answer",
+          title: 'When students check an AI answer',
+          description: "University branding and students’ voluntary verification of AI answers. Adviser: Dr. Jihye Lee.",
+          section: "Projects",handler: () => {
+              window.location.href = "/research/verification/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%6D%6B%34%32%35%35%35@%6D%79.%75%74%65%78%61%73.%65%64%75", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/bellakang017", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Bella-Kang-Academic-CV.pdf", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>
